@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/jawadindo/hse-tournee/releases/download/v.1.0.4/HSE_V1.0.4.apk",
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/jawadindo/hse-tournee/releases/download/v1.0.5/HSE_V1.0.5.apk",
   "changelog": "جديد\n• صور لكل قسم في وحدة N1: إضافة صور بالكاميرا أو من المعرض لكل معيار (AUTORISATION / CIRCULATION / MO / EPI / DCI / ENGIN / OUTIL)، مع إمكانية تسمية الصورة وتحريكها وحذفها.\n• الصور تظهر مرتبة حسب القسم في معاينة PDF وفي ملف CSV.\n• تطبيق الإدارة: تفاصيل تقرير N1 تعرض الصور المحمّلة من report_photos عبر parentId، كباقي الوحدات.\n• اكتمال مفاتيح الترجمة الإنجليزية (values-en) الخاصة بوحدة N1/الأمن.\n\nNouveautés\n• Photos par section pour l'unité N1 : ajout par caméra ou galerie pour chaque standard (AUTORISATION / CIRCULATION / MO / EPI / DCI / ENGIN / OUTIL), avec légende, réordonnancement et suppression.\n• Photos intégrées à l'aperçu PDF et au CSV, et affichées dans les détails N1 côté administration.\n• Traductions anglaises complétées pour l'unité N1/sécurité."
 }
